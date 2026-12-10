@@ -113,7 +113,8 @@ private void Awake()
     {
         if (postAnimation == null) return;
 
-        await postAnimation.PlayAsync(animationManager);
+        // 槍の発射後にクリック待ちを挟まず破砕演出へ繋げる(BattleManagerと同じくautoAdvance)
+        await postAnimation.PlayAsync(animationManager, autoAdvance: true);
     }
 
     private const float ShatterForce = 15f;
