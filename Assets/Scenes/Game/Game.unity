@@ -314,6 +314,9 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1370990397}
+  - {fileID: 754221510}
+  - {fileID: 1022651727}
   - {fileID: 1378661441}
   - {fileID: 1554638456}
   - {fileID: 1718309216}
@@ -956,7 +959,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 0}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -984,11 +987,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 269518092}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 959, y: 254}
+  m_AnchoredPosition: {x: -1, y: -286}
   m_SizeDelta: {x: 503.5483, y: 1491.6038}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &788301706
@@ -1591,7 +1594,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 0}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1619,11 +1622,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 269518092}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1435, y: 504.814}
+  m_AnchoredPosition: {x: 475, y: -35.186005}
   m_SizeDelta: {x: 498.9381, y: 498.9381}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1052430627
@@ -3033,7 +3036,7 @@ MonoBehaviour:
       m_Calls: []
   m_Sprite: {fileID: 0}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -3061,11 +3064,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 269518092}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 404.61084, y: 228}
+  m_AnchoredPosition: {x: -555.38916, y: -312}
   m_SizeDelta: {x: 503.5483, y: 1491.6038}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1378661440
@@ -4303,8 +4306,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6377478451f07c742addc06f4cea0936, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  novelGameSettings:
-  - {fileID: 0}
+  eventGraph: {fileID: 0}
   commonResourceSettings: {fileID: 11400000, guid: 4ff74cd5f2fb87f40b661c5d76e0eb18, type: 2}
   characterKeyDatabase: {fileID: 11400000, guid: 67fe024c22a19334a9a0fd67c36642fa, type: 2}
   NarrationText: {fileID: 458530393}
@@ -4312,7 +4314,6 @@ MonoBehaviour:
   CharacterNamePlate: {fileID: 1099195134}
   soundHub: {fileID: 1089528258}
   bgmVolumeCap: 0
-  isEvent: 0
   SceneName: 
   fastForwardKey: 306
   fastForwardTypingSpeed: 0
@@ -4584,9 +4585,6 @@ SceneRoots:
   m_Roots:
   - {fileID: 1273441355}
   - {fileID: 269518092}
-  - {fileID: 1022651727}
-  - {fileID: 1370990397}
-  - {fileID: 754221510}
   - {fileID: 872751494}
   - {fileID: 1824537051}
   - {fileID: 1132999051}
