@@ -7,7 +7,7 @@ using System;
 
 namespace NovelGameDialogue
 {
-    public class MessageExecuter
+    public class MessageExecutor
     {
         private static bool IsNarrationMarker(string characterId, string stateKey)
         {
@@ -33,7 +33,7 @@ namespace NovelGameDialogue
             IsSkip = isSkip;
         }
 
-        public MessageExecuter(
+        public MessageExecutor(
             SpriteDictionary spriteDictionary,
             Dictionary<CharacterKey, CharacterSpriteRenderer> registry,
             CharacterKeyDatabase characterKeyDatabase = null)
