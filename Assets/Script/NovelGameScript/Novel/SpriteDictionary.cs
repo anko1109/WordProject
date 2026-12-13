@@ -30,7 +30,7 @@ namespace NovelGameDialogue
                 string characterId = NormalizeKey(sp.CharacterKey.CharacterId);
                 string stateKey = NormalizeKey(sp.KeyEnum);
 
-                if (stateKey.Length == 0 || sp.CharactorSprite == null)
+                if (stateKey.Length == 0 || sp.CharacterSprite == null)
                 {
                     continue;
                 }
@@ -40,7 +40,7 @@ namespace NovelGameDialogue
                     keyDict = new Dictionary<string, Sprite>(StringComparer.OrdinalIgnoreCase);
                     CharacterSpriteByKey[sp.CharacterKey] = keyDict;
                 }
-                keyDict[stateKey] = sp.CharactorSprite;
+                keyDict[stateKey] = sp.CharacterSprite;
 
                 if (characterId.Length > 0)
                 {
@@ -49,7 +49,7 @@ namespace NovelGameDialogue
                         idDict = new Dictionary<string, Sprite>(StringComparer.OrdinalIgnoreCase);
                         CharacterSpriteById[characterId] = idDict;
                     }
-                    idDict[stateKey] = sp.CharactorSprite;
+                    idDict[stateKey] = sp.CharacterSprite;
                 }
             }
         }
