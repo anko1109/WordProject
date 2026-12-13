@@ -73,7 +73,7 @@ public struct TransformSnapshot
     }
 }
 
-public class NovelAnimationExecuter
+public class NovelAnimationExecutor
 {
     private PlayableGraph graph;
 
@@ -124,7 +124,7 @@ public class NovelAnimationExecuter
 
         if (autoAdvancePredicate == null || !autoAdvancePredicate())
         {
-            await MessageExecuter.WaitUntilAsync(() =>
+            await MessageExecutor.WaitUntilAsync(() =>
                 Input.GetMouseButton(0)
                 || (autoAdvancePredicate != null && autoAdvancePredicate()));
         }

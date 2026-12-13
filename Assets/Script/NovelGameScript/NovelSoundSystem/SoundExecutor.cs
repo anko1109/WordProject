@@ -1,7 +1,7 @@
 using UnityEngine;
 using System.Threading.Tasks;
 
-public class SoundExecuter
+public class SoundExecutor
 {
     public async Task CrossFadeAsync(AudioSource from, AudioSource to, AudioClip clip, float duration, float targetVolume)
     {

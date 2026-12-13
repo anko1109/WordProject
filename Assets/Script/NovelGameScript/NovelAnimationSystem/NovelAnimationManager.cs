@@ -7,7 +7,7 @@ public class NovelAnimationManager
 {
     private event Action AnimFinished;
     private Dictionary<AnimationKey, Animator> animatorData = new();
-    private NovelAnimationExecuter animationExecuter = new();
+    private NovelAnimationExecutor animationExecutor = new();
     private readonly Func<bool> autoAdvancePredicate;
 
     public NovelAnimationManager(NovelAnimationObject[] objects, Func<bool> autoAdvancePredicate = null)
@@ -56,7 +56,7 @@ public class NovelAnimationManager
         }
         Debug.Log("ExecuteAnimation");
         Func<bool> predicate = forceAutoAdvance ? (() => true) : autoAdvancePredicate;
-        await animationExecuter.ExecuteAsync(animator, animationClip, preserveFinalState, predicate);
+        await animationExecutor.ExecuteAsync(animator, animationClip, preserveFinalState, predicate);
         AnimFinished?.Invoke();
     }
 }
