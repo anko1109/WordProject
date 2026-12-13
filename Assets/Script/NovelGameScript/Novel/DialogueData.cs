@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Serialization;
 using System.Collections.Generic;
 
 namespace NovelGameDialogue
@@ -8,7 +9,8 @@ namespace NovelGameDialogue
     {
         public CharacterKey CharacterKey;
         public string KeyEnum;
-        public Sprite CharactorSprite;
+        [FormerlySerializedAs("CharactorSprite")]
+        public Sprite CharacterSprite;
     }
 
     [System.Serializable]
