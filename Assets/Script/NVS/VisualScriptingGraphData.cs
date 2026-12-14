@@ -83,6 +83,9 @@ public class EdgeData
     public string OutputPortName;
     public string InputNodeGuid;
     public string InputPortName;
+
+    // NVSEditor上の折れ点(リルート)の位置。実行側は読まない。
+    public List<Vector2> Waypoints = new();
 }
 
 public enum MemberKind
