@@ -9,17 +9,18 @@ namespace NVSEditor
     // 循環があると実行時にInvokeActionが無限再帰し、StackOverflowException(catch不能)でクラッシュするため。
     public static class CycleDetector
     {
-        public static bool HasNoCycles(IEnumerable<Edge> edges, out List<string> cycleDescriptions)
+        // リルートを素通りして判定するため、Edgeではなく実ノード同士の接続(VisualScriptingGraphView.CollectConnections)を受け取る。
+        public static bool HasNoCycles(IEnumerable<(Port Output, Port Input)> connections, out List<string> cycleDescriptions)
         {
             Dictionary<Node, List<Node>> dependsOn = new Dictionary<Node, List<Node>>();
 
-            foreach (Edge edge in edges)
+            foreach ((Port Output, Port Input) connection in connections)
             {
-                if (edge.output.node is not ActionNode || edge.input.node is not ActionNode) continue;
-                if (edge.output.portName != "Result") continue;
+                if (connection.Output.node is not ActionNode || connection.Input.node is not ActionNode) continue;
+                if (connection.Output.portName != "Result") continue;
 
-                Node consumer = edge.input.node;
-                Node source = edge.output.node;
+                Node consumer = connection.Input.node;
+                Node source = connection.Output.node;
 
                 if (!dependsOn.TryGetValue(consumer, out List<Node> sources))
                 {
