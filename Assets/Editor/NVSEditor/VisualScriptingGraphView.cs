@@ -13,6 +13,9 @@ namespace NVSEditor
     // ディスクへの書き込みはUnityの通常のアセットと同じく、保存ボタンかプロジェクトの保存で行われる。
     public class VisualScriptingGraphView : GraphView
     {
+        // リルート(線の折れ点)は専用クラスを作らず、素のNodeにこのUSSクラスを付けて見分ける。
+        public const string RerouteClassName = "nvs-reroute";
+
         // 編集中のグラフ。nullならグラフ未選択。
         public VisualScriptingGraphData GraphData { get; private set; }
 
@@ -39,6 +42,9 @@ namespace NVSEditor
             this.AddManipulator(new ContextualMenuManipulator(PopulateContextualMenu));
 
             graphViewChanged = OnGraphViewChanged;
+
+            // SelectionDraggerより先に受け取るためTrickleDownで登録する。
+            RegisterCallback<MouseDownEvent>(OnMouseDown, TrickleDown.TrickleDown);
         }
 
         // アセットの内容で表示を作り直す。dataがnullなら空にするだけ。
@@ -79,7 +85,14 @@ namespace NVSEditor
                         .Find(p => p.direction == Direction.Input && p.portName == edgeData.InputPortName);
                     if (outputPort == null || inputPort == null) continue;
 
-                    AddElement(outputPort.ConnectTo(inputPort));
+                    Port previous = outputPort;
+                    foreach (Vector2 waypoint in edgeData.Waypoints)
+                    {
+                        Node reroute = AddRerouteNode(outputPort.portType, waypoint);
+                        AddElement(previous.ConnectTo(GetRerouteInput(reroute)));
+                        previous = GetRerouteOutput(reroute);
+                    }
+                    AddElement(previous.ConnectTo(inputPort));
                 }
 
                 dataChanged |= EnsureStartNode();
@@ -167,6 +180,20 @@ namespace NVSEditor
                 }
             }
 
+            // この時点のViewはまだ変更前なので、変更後のエッジ集合を組み立ててからリルート付きの接続を作り直す。
+            List<Edge> edgeSet = edges.ToList();
+            if (change.elementsToRemove != null)
+            {
+                edgeSet.RemoveAll(e => change.elementsToRemove.Contains(e)
+                                       || change.elementsToRemove.Contains(e.output.node)
+                                       || change.elementsToRemove.Contains(e.input.node));
+            }
+            if (change.edgesToCreate != null)
+            {
+                edgeSet.AddRange(change.edgesToCreate);
+            }
+            ReplaceRerouteEdges(edgeSet);
+
             EditorUtility.SetDirty(GraphData);
 
             // ノードを消すとGraphData.Nodesの番号がずれるので、入力欄をつなぎ直す。
@@ -182,13 +209,150 @@ namespace NVSEditor
             if (change.edgesToCreate == null || change.edgesToCreate.Count == 0) return;
 
             List<Edge> currentEdges = edges.ToList();
+            List<(Port Output, Port Input)> currentConnections = CollectConnections(currentEdges)
+                .Select(c => (c.Output, c.Input))
+                .ToList();
             // 読み込んだ時点で循環があるグラフでは、新しい接続をすべて拒否しないよう検査しない。
-            if (!CycleDetector.HasNoCycles(currentEdges, out _)) return;
+            if (!CycleDetector.HasNoCycles(currentConnections, out _)) return;
 
-            if (CycleDetector.HasNoCycles(currentEdges.Concat(change.edgesToCreate), out List<string> cycles)) return;
+            List<(Port Output, Port Input)> nextConnections = CollectConnections(currentEdges.Concat(change.edgesToCreate))
+                .Select(c => (c.Output, c.Input))
+                .ToList();
+            if (CycleDetector.HasNoCycles(nextConnections, out List<string> cycles)) return;
 
             Debug.LogWarning("循環参照になるため接続しませんでした(実行時にクラッシュする可能性があります): " + string.Join(", ", cycles));
             change.edgesToCreate.Clear();
+        }
+
+        // エッジをダブルクリックすると、その位置にリルートを挟む。
+        private void OnMouseDown(MouseDownEvent evt)
+        {
+            if (evt.clickCount != 2) return;
+
+            VisualElement target = (VisualElement)evt.target;
+            Edge edge = target.GetFirstOfType<Edge>();
+            if (edge == null) return;
+
+            Vector2 position = contentViewContainer.WorldToLocal(evt.mousePosition);
+            InsertReroute(edge, position);
+            evt.StopPropagation();
+        }
+
+        // graphViewChangedを通らない操作なので、アセットへの反映もここで行う。
+        private void InsertReroute(Edge edge, Vector2 position)
+        {
+            Undo.RecordObject(GraphData, "リルートを追加");
+
+            EdgeData removed = ToEdgeData(edge);
+            Port output = edge.output;
+            Port input = edge.input;
+
+            output.Disconnect(edge);
+            input.Disconnect(edge);
+            RemoveElement(edge);
+
+            Node reroute = AddRerouteNode(output.portType, position);
+            AddElement(output.ConnectTo(GetRerouteInput(reroute)));
+            AddElement(GetRerouteOutput(reroute).ConnectTo(input));
+
+            if (removed != null)
+            {
+                GraphData.Edges.RemoveAll(e => IsSameEdge(e, removed));
+            }
+            ReplaceRerouteEdges(edges.ToList());
+
+            EditorUtility.SetDirty(GraphData);
+        }
+
+        // 入力1・出力1だけの極小ノード。アセットのNodesには載らず、EdgeData.Waypointsとして保存される。
+        private Node AddRerouteNode(Type portType, Vector2 position)
+        {
+            Node reroute = new Node();
+            reroute.AddToClassList(RerouteClassName);
+            reroute.titleContainer.style.display = DisplayStyle.None;
+
+            Port input = Port.Create<Edge>(Orientation.Horizontal, Direction.Input, Port.Capacity.Single, portType);
+            input.portName = string.Empty;
+            reroute.inputContainer.Add(input);
+
+            Port output = Port.Create<Edge>(Orientation.Horizontal, Direction.Output, Port.Capacity.Single, portType);
+            output.portName = string.Empty;
+            reroute.outputContainer.Add(output);
+
+            reroute.RefreshPorts();
+            reroute.RefreshExpandedState();
+            reroute.SetPosition(new Rect(position, Vector2.zero));
+            AddElement(reroute);
+            return reroute;
+        }
+
+        // Waypoints付きのEdgeDataを、渡されたエッジ集合から作り直す。Waypoints無しのEdgeDataは触らない。
+        private void ReplaceRerouteEdges(IEnumerable<Edge> edgeSet)
+        {
+            GraphData.Edges.RemoveAll(e => e.Waypoints.Count > 0);
+
+            foreach ((Port Output, Port Input, List<Vector2> Waypoints) connection in CollectConnections(edgeSet))
+            {
+                if (connection.Waypoints.Count == 0) continue;
+                if (connection.Output.node is not BaseNode outputNode) continue;
+                if (connection.Input.node is not BaseNode inputNode) continue;
+
+                GraphData.Edges.Add(new EdgeData
+                {
+                    OutputNodeGuid = outputNode.NodeGuid,
+                    OutputPortName = connection.Output.portName,
+                    InputNodeGuid = inputNode.NodeGuid,
+                    InputPortName = connection.Input.portName,
+                    Waypoints = connection.Waypoints
+                });
+            }
+        }
+
+        // リルートを挟んだエッジの鎖を、実ノード同士の1本の接続に畳む。途中のリルート位置はWaypointsに入る。
+        // 出口が繋がっていないリルートの鎖は接続として扱わない。
+        public static List<(Port Output, Port Input, List<Vector2> Waypoints)> CollectConnections(IEnumerable<Edge> edgeSet)
+        {
+            List<Edge> edgeList = edgeSet.ToList();
+
+            Dictionary<Node, Edge> rerouteOutgoing = new Dictionary<Node, Edge>();
+            foreach (Edge edge in edgeList)
+            {
+                if (IsReroute(edge.output.node)) rerouteOutgoing[edge.output.node] = edge;
+            }
+
+            List<(Port Output, Port Input, List<Vector2> Waypoints)> connections = new();
+            foreach (Edge edge in edgeList)
+            {
+                if (IsReroute(edge.output.node)) continue;
+
+                List<Vector2> waypoints = new List<Vector2>();
+                Edge current = edge;
+                while (current != null && IsReroute(current.input.node))
+                {
+                    waypoints.Add(current.input.node.GetPosition().position);
+                    rerouteOutgoing.TryGetValue(current.input.node, out current);
+                }
+                if (current == null) continue;
+
+                connections.Add((edge.output, current.input, waypoints));
+            }
+
+            return connections;
+        }
+
+        public static bool IsReroute(Node node)
+        {
+            return node.ClassListContains(RerouteClassName);
+        }
+
+        private static Port GetRerouteInput(Node reroute)
+        {
+            return reroute.inputContainer.Q<Port>();
+        }
+
+        private static Port GetRerouteOutput(Node reroute)
+        {
+            return reroute.outputContainer.Q<Port>();
         }
 
         private static EdgeData ToEdgeData(Edge edge)

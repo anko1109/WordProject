@@ -9,12 +9,12 @@ namespace MyTween
         Task ExecuteAsync();
     }
 
-    public interface IAnimationExecuter
+    public interface IAnimationExecutor
     {
         Task Execute(IRuntimeCommand command);
     }
 
-    public sealed class AnimationExecuter : IAnimationExecuter
+    public sealed class AnimationExecutor : IAnimationExecutor
     {
         public Task Execute(IRuntimeCommand command)
         {

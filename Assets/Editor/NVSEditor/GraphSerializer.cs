@@ -64,7 +64,10 @@ namespace NVSEditor
                 problems.Add("型が一致しない接続: " + string.Join(", ", incompatibleEdges));
             }
 
-            if (!CycleDetector.HasNoCycles(edgeList, out List<string> cycles))
+            List<(Port Output, Port Input)> connections = VisualScriptingGraphView.CollectConnections(edgeList)
+                .Select(c => (c.Output, c.Input))
+                .ToList();
+            if (!CycleDetector.HasNoCycles(connections, out List<string> cycles))
             {
                 problems.Add("循環参照(実行時にクラッシュする可能性があります): " + string.Join(", ", cycles));
             }

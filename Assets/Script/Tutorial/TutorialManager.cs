@@ -166,7 +166,7 @@ private void Awake()
         // ===== 最初のやつ =====
         await novelEventManager.PlayAsync(tutorealData.a);
 
-        await MessageExecuter.WaitUntilAsync(() => Input.GetMouseButtonDown(0));
+        await MessageExecutor.WaitUntilAsync(() => Input.GetMouseButtonDown(0));
 
         // ===== ここで文字スロット表示 =====
         t1.gameObject.SetActive(false);       
@@ -191,12 +191,12 @@ private void Awake()
             await Task.Yield();
         }
         
-        await MessageExecuter.WaitUntilAsync(() => Input.GetMouseButtonDown(0));
+        await MessageExecutor.WaitUntilAsync(() => Input.GetMouseButtonDown(0));
 
         t1.gameObject.SetActive(true); 
         t1.transform.SetSiblingIndex(7); 
 
-        await MessageExecuter.WaitUntilAsync(() => Input.GetMouseButtonDown(0));
+        await MessageExecutor.WaitUntilAsync(() => Input.GetMouseButtonDown(0));
 
 
         // ===== レスだ抜き解説２ =====
@@ -220,7 +220,7 @@ private void Awake()
         mouse.MouseSubscrive(JudgmentWord);
 
         mouse.IsControll = true;
-        await MessageExecuter.WaitUntilAsync(() => GetWord);
+        await MessageExecutor.WaitUntilAsync(() => GetWord);
         GetWord = false;
 
         // ===== レスだぬきブちぎれ =====
@@ -235,7 +235,7 @@ private void Awake()
             await novelEventManager.PlayAsync(tutorealData.d);
 
             mouse.IsControll = true;
-            await MessageExecuter.WaitUntilAsync(() => GetWord);
+            await MessageExecutor.WaitUntilAsync(() => GetWord);
             GetWord = false;
         }
 
@@ -261,7 +261,7 @@ private void Awake()
 
         wObj.Remove(aaa);
 
-        await MessageExecuter.WaitUntilAsync(() => Input.GetMouseButtonDown(0));
+        await MessageExecutor.WaitUntilAsync(() => Input.GetMouseButtonDown(0));
         Debug.Log("Tutoreal3");
         // ===== 二文字目 =====
 
@@ -271,7 +271,7 @@ private void Awake()
         t1.gameObject.SetActive(false);
 
         mouse.IsControll = true;
-        await MessageExecuter.WaitUntilAsync(() => GetWord);
+        await MessageExecutor.WaitUntilAsync(() => GetWord);
         GetWord = false;
 
         while(!bAnswer_2)
@@ -285,7 +285,7 @@ private void Awake()
             await novelEventManager.PlayAsync(tutorealData.d);
 
             mouse.IsControll = true;
-            await MessageExecuter.WaitUntilAsync(() => GetWord);
+            await MessageExecutor.WaitUntilAsync(() => GetWord);
             GetWord = false;
         }
 

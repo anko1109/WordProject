@@ -47,7 +47,7 @@ public class NovelEventManager : MonoBehaviour
     private TextDialogueOption textOption;
     private SpriteDictionary spriteDictionary;
     private Dictionary<CharacterKey, CharacterSpriteRenderer> characterRegistry;
-    private MessageExecuter mExecuter;
+    private MessageExecutor mExecutor;
     private NovelAnimationManager animationManager;
     private CancellationTokenSource dialogueCts;
     private CancellationTokenSource graphCts;
@@ -128,7 +128,7 @@ public class NovelEventManager : MonoBehaviour
             characterRegistry[key] = renderer;
         }
 
-        mExecuter = new MessageExecuter(
+        mExecutor = new MessageExecutor(
             spriteDictionary,
             characterRegistry,
             characterKeyDatabase);
@@ -155,7 +155,7 @@ public class NovelEventManager : MonoBehaviour
     {
         animationManager = new NovelAnimationManager(
             UnityEngine.Object.FindObjectsByType<NovelAnimationObject>(FindObjectsSortMode.None),
-            () => mExecuter != null && mExecuter.IsSkip);
+            () => mExecutor != null && mExecutor.IsSkip);
 
         _ = Novel();
     }
@@ -202,7 +202,7 @@ public class NovelEventManager : MonoBehaviour
                 characterKeyDatabase);
 
         dialogueCts = new CancellationTokenSource();
-        currentDialogueTask = mExecuter.StartDialogueAsync(
+        currentDialogueTask = mExecutor.StartDialogueAsync(
             textOption,
             dialogueData,
             dialogueCts.Token);
@@ -230,7 +230,7 @@ public class NovelEventManager : MonoBehaviour
                 characterKeyDatabase);
 
         dialogueCts = new CancellationTokenSource();
-        currentDialogueTask = mExecuter.StartDialogueAsync(
+        currentDialogueTask = mExecutor.StartDialogueAsync(
             textOption,
             dialogueData,
             dialogueCts.Token);
@@ -380,7 +380,7 @@ public class NovelEventManager : MonoBehaviour
 
         bool holding = Input.GetKey(fastForwardKey);
 
-        mExecuter?.SetSkip(holding);
+        mExecutor?.SetSkip(holding);
 
         if (holding && !isFastForwarding)
         {
@@ -408,7 +408,7 @@ public class NovelEventManager : MonoBehaviour
         }
 
         isFastForwarding = false;
-        mExecuter?.SetSkip(false);
+        mExecutor?.SetSkip(false);
     }
 
     private async Task SkipToSceneAsync()

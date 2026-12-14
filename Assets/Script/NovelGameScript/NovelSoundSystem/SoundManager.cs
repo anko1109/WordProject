@@ -7,7 +7,7 @@ public class SoundManager
     private AudioSource current;
     private AudioSource next;
     private readonly AudioSource seSource;
-    private readonly SoundExecuter executer = new();
+    private readonly SoundExecutor executor = new();
 
     public SoundManager(AudioSource bgmSourceA, AudioSource bgmSourceB, AudioSource seSource)
     {
@@ -46,7 +46,7 @@ public class SoundManager
                 await SwitchBGM(audioClip, volume, fadeDuration, bgmVolumeCap);
                 break;
             case SoundType.SE:
-                executer.PlayOneShot(seSource, audioClip);
+                executor.PlayOneShot(seSource, audioClip);
                 break;
         }
     }
@@ -61,7 +61,7 @@ public class SoundManager
             return;
         }
 
-        await executer.CrossFadeAsync(current, next, audioClip, fadeDuration, targetVolume);
+        await executor.CrossFadeAsync(current, next, audioClip, fadeDuration, targetVolume);
 
         (current, next) = (next, current);
     }
