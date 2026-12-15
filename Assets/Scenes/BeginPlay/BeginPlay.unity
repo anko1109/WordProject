@@ -978,42 +978,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   eventGraph: {fileID: 11400000, guid: a746bd0deca7458469a574e0b77dbf07, type: 2}
-  novelGameSettings:
-  - {fileID: 11400000, guid: aa079408c2dbf0a43bcab2be831f5e76, type: 2}
-  - {fileID: 11400000, guid: a0f5a0da0c9abae46b250dce366e3b00, type: 2}
-  - {fileID: 11400000, guid: 800931d07c5b9a541bbc44e1c2ba9c75, type: 2}
-  - {fileID: 11400000, guid: 99f81c45d61e5d04ba9b28ca65ffe43d, type: 2}
-  - {fileID: 11400000, guid: 800931d07c5b9a541bbc44e1c2ba9c75, type: 2}
-  - {fileID: 11400000, guid: 6a2ab3e6a245b7841bc294f3aaed1960, type: 2}
-  - {fileID: 11400000, guid: a04dce57257ab78478409d9680522c5c, type: 2}
-  - {fileID: 11400000, guid: 5786ae9c3a16b774587bc5cfa9857f49, type: 2}
-  - {fileID: 11400000, guid: 46bd6f4f5c4007144ac5f5d6cf2ea637, type: 2}
-  - {fileID: 11400000, guid: 25146b1763ef7fe4e8d956299f9ab4dd, type: 2}
-  - {fileID: 11400000, guid: 3ca055892a689cc458d35a22fc5be5c2, type: 2}
-  - {fileID: 11400000, guid: 4d5fc35f217f809488416e9bdd514cdd, type: 2}
-  - {fileID: 11400000, guid: a04dce57257ab78478409d9680522c5c, type: 2}
-  - {fileID: 11400000, guid: 53fe1ff6a04e22444a53dfc318005676, type: 2}
-  - {fileID: 11400000, guid: f60ca5a6b6a7b49438a3f112d8caf098, type: 2}
-  - {fileID: 11400000, guid: d170f8209a4e2444cb0a950ed228789d, type: 2}
-  - {fileID: 11400000, guid: 7fc6ca11c3b941b4c94b22993d6549a0, type: 2}
-  - {fileID: 11400000, guid: 3a439cef5d301134abd81acd333867bb, type: 2}
-  - {fileID: 11400000, guid: a47ebc66d531b9547b9c58509e9c68f9, type: 2}
-  - {fileID: 11400000, guid: c040624e3c0df5c4cada63e86e3d1141, type: 2}
-  - {fileID: 11400000, guid: a04dce57257ab78478409d9680522c5c, type: 2}
-  - {fileID: 11400000, guid: 41b100b443dff53458c3a2e7c462c1ec, type: 2}
-  - {fileID: 11400000, guid: 800931d07c5b9a541bbc44e1c2ba9c75, type: 2}
-  - {fileID: 11400000, guid: c307f68addb82e542bca256fa618fd22, type: 2}
-  - {fileID: 11400000, guid: cb12020d6421d564d86f9e664c4a39e9, type: 2}
-  - {fileID: 11400000, guid: a04dce57257ab78478409d9680522c5c, type: 2}
-  - {fileID: 11400000, guid: c690acfd93e518343bcae5fee0836484, type: 2}
-  - {fileID: 11400000, guid: 4270f164c00e74d48a0f90ce69b1febc, type: 2}
-  - {fileID: 11400000, guid: 800931d07c5b9a541bbc44e1c2ba9c75, type: 2}
-  - {fileID: 11400000, guid: 4375db43ede053d4bb5e30172153045e, type: 2}
-  - {fileID: 11400000, guid: a04dce57257ab78478409d9680522c5c, type: 2}
-  - {fileID: 11400000, guid: 787c41440a6277549ba4f348b2e459d5, type: 2}
-  - {fileID: 11400000, guid: a5ae80eef94e3c94aa3e1841aac3616d, type: 2}
-  - {fileID: 11400000, guid: 800931d07c5b9a541bbc44e1c2ba9c75, type: 2}
-  - {fileID: 11400000, guid: cf639bf9e5be6c841b2b33a5d9e0c7fc, type: 2}
   commonResourceSettings: {fileID: 11400000, guid: 4ff74cd5f2fb87f40b661c5d76e0eb18, type: 2}
   characterKeyDatabase: {fileID: 11400000, guid: 67fe024c22a19334a9a0fd67c36642fa, type: 2}
   NarrationText: {fileID: 830909196}
@@ -1021,7 +985,6 @@ MonoBehaviour:
   CharacterNamePlate: {fileID: 930519334}
   soundHub: {fileID: 1208485061}
   bgmVolumeCap: 1
-  isEvent: 0
   SceneName: Tutorial
   fastForwardKey: 306
   fastForwardTypingSpeed: 0
@@ -1059,7 +1022,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &881318538
 SpriteRenderer:
   serializedVersion: 2

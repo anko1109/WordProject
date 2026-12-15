@@ -54,142 +54,189 @@ MonoBehaviour:
     OutputPortName: Out
     InputNodeGuid: 25e6ce4f-bb57-48c9-a5ff-fdb7d148e0f1
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 25e6ce4f-bb57-48c9-a5ff-fdb7d148e0f1
     OutputPortName: Out
     InputNodeGuid: a8d63559-29f6-4fe1-8b28-368fcf006ffb
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: a8d63559-29f6-4fe1-8b28-368fcf006ffb
     OutputPortName: Out
     InputNodeGuid: 5a6fc690-1711-45f5-bf6c-ad0bddf4ff77
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 5a6fc690-1711-45f5-bf6c-ad0bddf4ff77
     OutputPortName: Out
     InputNodeGuid: 93ca5613-3fc5-41c7-ba91-e8d974f72810
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 93ca5613-3fc5-41c7-ba91-e8d974f72810
     OutputPortName: Out
     InputNodeGuid: db9c9536-7fa4-4410-8e7c-b65180262757
     InputPortName: In
-  - OutputNodeGuid: db9c9536-7fa4-4410-8e7c-b65180262757
-    OutputPortName: Out
-    InputNodeGuid: 9dc058d2-e5ee-4c53-9fab-35769f2c1610
-    InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 9dc058d2-e5ee-4c53-9fab-35769f2c1610
     OutputPortName: Out
     InputNodeGuid: 11f445ec-0560-4d41-8aa7-1a1985ee2e37
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 11f445ec-0560-4d41-8aa7-1a1985ee2e37
     OutputPortName: Out
     InputNodeGuid: 15726f0a-fe93-42ce-87e1-9635da7d64c1
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 15726f0a-fe93-42ce-87e1-9635da7d64c1
     OutputPortName: Out
     InputNodeGuid: 58470b82-c938-4c62-a559-48d702889a2f
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 58470b82-c938-4c62-a559-48d702889a2f
     OutputPortName: Out
     InputNodeGuid: faa97d3e-06de-4825-860c-f7609a237f2a
     InputPortName: In
-  - OutputNodeGuid: faa97d3e-06de-4825-860c-f7609a237f2a
-    OutputPortName: Out
-    InputNodeGuid: 72106248-934e-41ad-9465-ec76cade2193
-    InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 72106248-934e-41ad-9465-ec76cade2193
     OutputPortName: Out
     InputNodeGuid: 58dd5b5e-73c4-43d7-b4bf-f78b13a05258
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 58dd5b5e-73c4-43d7-b4bf-f78b13a05258
     OutputPortName: Out
     InputNodeGuid: 3ad584d0-bf98-419d-9381-b0b47696e325
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 3ad584d0-bf98-419d-9381-b0b47696e325
     OutputPortName: Out
     InputNodeGuid: 9cff7d34-3ab7-475d-b45f-62649679a7f0
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 9cff7d34-3ab7-475d-b45f-62649679a7f0
     OutputPortName: Out
     InputNodeGuid: 4d488417-de1f-4c99-8e9b-28a00616cad7
     InputPortName: In
-  - OutputNodeGuid: 4d488417-de1f-4c99-8e9b-28a00616cad7
-    OutputPortName: Out
-    InputNodeGuid: 46bccff4-6604-4f86-8421-a773d9e39629
-    InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 46bccff4-6604-4f86-8421-a773d9e39629
     OutputPortName: Out
     InputNodeGuid: 8f9a1f88-fd2d-498c-8375-9a8c32a76a81
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 8f9a1f88-fd2d-498c-8375-9a8c32a76a81
     OutputPortName: Out
     InputNodeGuid: 267cca56-d5c8-488e-962c-f92fffa294cf
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 267cca56-d5c8-488e-962c-f92fffa294cf
     OutputPortName: Out
     InputNodeGuid: 7ad9e484-2712-4bda-9153-5a889fea5ee7
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 7ad9e484-2712-4bda-9153-5a889fea5ee7
     OutputPortName: Out
     InputNodeGuid: 7f2d5b45-1723-4767-bcb5-d8831a71bef9
     InputPortName: In
-  - OutputNodeGuid: 7f2d5b45-1723-4767-bcb5-d8831a71bef9
-    OutputPortName: Out
-    InputNodeGuid: 508cef1a-7738-4af3-a0b5-982695a7600f
-    InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 508cef1a-7738-4af3-a0b5-982695a7600f
     OutputPortName: Out
     InputNodeGuid: d5a1b1ac-f354-4a03-8036-a4d11f229e69
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: d5a1b1ac-f354-4a03-8036-a4d11f229e69
     OutputPortName: Out
     InputNodeGuid: 206a1d5a-8beb-4444-ab9b-8e2a57e317bb
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 206a1d5a-8beb-4444-ab9b-8e2a57e317bb
     OutputPortName: Out
     InputNodeGuid: ab38827d-06e7-45b3-af67-56821a30c31a
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: ab38827d-06e7-45b3-af67-56821a30c31a
     OutputPortName: Out
     InputNodeGuid: 2dce9738-e1c4-4871-9e6f-7edf54ba6d57
     InputPortName: In
-  - OutputNodeGuid: 2dce9738-e1c4-4871-9e6f-7edf54ba6d57
-    OutputPortName: Out
-    InputNodeGuid: 95062b58-2017-44c0-afb3-5448d6d327ff
-    InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 95062b58-2017-44c0-afb3-5448d6d327ff
     OutputPortName: Out
     InputNodeGuid: 216c36fd-74db-49a5-8b02-fa6ea2ba0762
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 216c36fd-74db-49a5-8b02-fa6ea2ba0762
     OutputPortName: Out
     InputNodeGuid: b15f2256-f03e-4995-bf99-c74c9d07f1f2
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: b15f2256-f03e-4995-bf99-c74c9d07f1f2
     OutputPortName: Out
     InputNodeGuid: dfe9b260-a4ee-41fd-af78-313966335c0f
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: dfe9b260-a4ee-41fd-af78-313966335c0f
     OutputPortName: Out
     InputNodeGuid: c68b67fb-576e-4304-ace1-7280e33a7307
     InputPortName: In
-  - OutputNodeGuid: c68b67fb-576e-4304-ace1-7280e33a7307
-    OutputPortName: Out
-    InputNodeGuid: 408b39b7-56f5-4a88-944f-e42e6cc6062b
-    InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 408b39b7-56f5-4a88-944f-e42e6cc6062b
     OutputPortName: Out
     InputNodeGuid: b6cbe880-725b-419b-8146-a58b9d9e2208
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: b6cbe880-725b-419b-8146-a58b9d9e2208
     OutputPortName: Out
     InputNodeGuid: 0bde2ce0-4da2-477a-a61b-a197aceb08a2
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 0bde2ce0-4da2-477a-a61b-a197aceb08a2
     OutputPortName: Out
     InputNodeGuid: 2472b5e5-eac2-4ed9-889b-d04a706cbe4d
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 2472b5e5-eac2-4ed9-889b-d04a706cbe4d
     OutputPortName: Out
     InputNodeGuid: 62cc30fb-3aa3-4fe6-bf49-573997e928f3
     InputPortName: In
+    Waypoints: []
+  - OutputNodeGuid: faa97d3e-06de-4825-860c-f7609a237f2a
+    OutputPortName: Out
+    InputNodeGuid: 72106248-934e-41ad-9465-ec76cade2193
+    InputPortName: In
+    Waypoints:
+    - {x: 2357, y: 644}
+    - {x: -71, y: 679}
+  - OutputNodeGuid: 4d488417-de1f-4c99-8e9b-28a00616cad7
+    OutputPortName: Out
+    InputNodeGuid: 46bccff4-6604-4f86-8421-a773d9e39629
+    InputPortName: In
+    Waypoints:
+    - {x: 2357, y: 904}
+    - {x: -71, y: 939}
+  - OutputNodeGuid: 7f2d5b45-1723-4767-bcb5-d8831a71bef9
+    OutputPortName: Out
+    InputNodeGuid: 508cef1a-7738-4af3-a0b5-982695a7600f
+    InputPortName: In
+    Waypoints:
+    - {x: 2357, y: 1164}
+    - {x: -71, y: 1199}
+  - OutputNodeGuid: 2dce9738-e1c4-4871-9e6f-7edf54ba6d57
+    OutputPortName: Out
+    InputNodeGuid: 95062b58-2017-44c0-afb3-5448d6d327ff
+    InputPortName: In
+    Waypoints:
+    - {x: 2394, y: 1424}
+    - {x: -71, y: 1459}
+  - OutputNodeGuid: c68b67fb-576e-4304-ace1-7280e33a7307
+    OutputPortName: Out
+    InputNodeGuid: 408b39b7-56f5-4a88-944f-e42e6cc6062b
+    InputPortName: In
+    Waypoints:
+    - {x: 2378, y: 1684}
+    - {x: -71, y: 1719}
+  - OutputNodeGuid: db9c9536-7fa4-4410-8e7c-b65180262757
+    OutputPortName: Out
+    InputNodeGuid: 9dc058d2-e5ee-4c53-9fab-35769f2c1610
+    InputPortName: In
+    Waypoints:
+    - {x: 2357, y: 384}
+    - {x: -71, y: 419}
   Members: []
   TargetTypeName: NovelNodeSource, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
     PublicKeyToken=null
@@ -215,10 +262,10 @@ MonoBehaviour:
         Title: "\u30B5\u30A6\u30F3\u30C9\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 400
+          x: 241
           y: 200
-          width: 0
-          height: 0
+          width: 283
+          height: 198
         Params:
         - Key: type
           Value:
@@ -243,10 +290,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 720
+          x: 556
           y: 200
-          width: 0
-          height: 0
+          width: 382
+          height: 184
         Params:
         - Key: dialogueType
           Value:
@@ -265,10 +312,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1040
+          x: 995
           y: 200
-          width: 0
-          height: 0
+          width: 414
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -287,10 +334,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1360
+          x: 1518
           y: 200
-          width: 0
-          height: 0
+          width: 324
+          height: 198
         Params:
         - Key: dialogueType
           Value:
@@ -309,10 +356,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1680
+          x: 1906
           y: 200
-          width: 0
-          height: 0
+          width: 414
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -331,10 +378,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 400
+          x: 31
           y: 460
-          width: 0
-          height: 0
+          width: 402
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -353,10 +400,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 720
+          x: 556
           y: 460
-          width: 0
-          height: 0
+          width: 414
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -403,10 +450,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1360
+          x: 1450
           y: 460
-          width: 0
-          height: 0
+          width: 312
+          height: 198
         Params:
         - Key: dialogueType
           Value:
@@ -425,10 +472,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1680
+          x: 1880
           y: 460
-          width: 0
-          height: 0
+          width: 295
+          height: 184
         Params:
         - Key: dialogueType
           Value:
@@ -447,10 +494,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 400
+          x: 61
           y: 720
-          width: 0
-          height: 0
+          width: 295
+          height: 198
         Params:
         - Key: dialogueType
           Value:
@@ -469,10 +516,10 @@ MonoBehaviour:
         Title: "\u30B5\u30A6\u30F3\u30C9\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 720
+          x: 491
           y: 720
-          width: 0
-          height: 0
+          width: 283
+          height: 198
         Params:
         - Key: type
           Value:
@@ -497,10 +544,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1040
+          x: 825
           y: 720
-          width: 0
-          height: 0
+          width: 414
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -541,10 +588,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1680
-          y: 720
-          width: 0
-          height: 0
+          x: 1830
+          y: 701
+          width: 389
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -563,10 +610,10 @@ MonoBehaviour:
         Title: "\u30B5\u30A6\u30F3\u30C9\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 400
+          x: 170
           y: 980
-          width: 0
-          height: 0
+          width: 283
+          height: 198
         Params:
         - Key: type
           Value:
@@ -591,10 +638,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 720
+          x: 598
           y: 980
-          width: 0
-          height: 0
+          width: 295
+          height: 184
         Params:
         - Key: dialogueType
           Value:
@@ -613,10 +660,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1040
+          x: 996
           y: 980
-          width: 0
-          height: 0
+          width: 295
+          height: 184
         Params:
         - Key: dialogueType
           Value:
@@ -657,10 +704,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1680
+          x: 1859
           y: 980
-          width: 0
-          height: 0
+          width: 295
+          height: 198
         Params:
         - Key: dialogueType
           Value:
@@ -679,10 +726,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 400
+          x: 142
           y: 1240
-          width: 0
-          height: 0
+          width: 414
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -701,10 +748,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 720
+          x: 669
           y: 1240
-          width: 0
-          height: 0
+          width: 312
+          height: 184
         Params:
         - Key: dialogueType
           Value:
@@ -745,10 +792,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1360
+          x: 1547
           y: 1240
-          width: 0
-          height: 0
+          width: 295
+          height: 184
         Params:
         - Key: dialogueType
           Value:
@@ -767,10 +814,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1680
+          x: 1951
           y: 1240
-          width: 0
-          height: 0
+          width: 406
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -789,10 +836,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 400
+          x: 103
           y: 1500
-          width: 0
-          height: 0
+          width: 414
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -811,10 +858,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 720
+          x: 598
           y: 1500
-          width: 0
-          height: 0
+          width: 312
+          height: 198
         Params:
         - Key: dialogueType
           Value:
@@ -833,10 +880,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1040
+          x: 910
           y: 1500
-          width: 0
-          height: 0
+          width: 402
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -855,10 +902,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1360
+          x: 1484
           y: 1500
-          width: 0
-          height: 0
+          width: 414
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -877,10 +924,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1680
+          x: 2046
           y: 1500
-          width: 0
-          height: 0
+          width: 295
+          height: 184
         Params:
         - Key: dialogueType
           Value:
@@ -899,10 +946,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 400
+          x: 77
           y: 1760
-          width: 0
-          height: 0
+          width: 414
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -921,10 +968,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 720
+          x: 598
           y: 1760
-          width: 0
-          height: 0
+          width: 312
+          height: 184
         Params:
         - Key: dialogueType
           Value:
@@ -971,10 +1018,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1360
+          x: 1454
           y: 1760
-          width: 0
-          height: 0
+          width: 414
+          height: 150
         Params:
         - Key: animationKey
           Value:
@@ -993,10 +1040,10 @@ MonoBehaviour:
         Title: "\u4F1A\u8A71\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 1680
+          x: 1939
           y: 1760
-          width: 0
-          height: 0
+          width: 295
+          height: 198
         Params:
         - Key: dialogueType
           Value:
