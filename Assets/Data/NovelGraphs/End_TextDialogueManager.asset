@@ -25,26 +25,32 @@ MonoBehaviour:
     OutputPortName: Out
     InputNodeGuid: a3bcadf4-a1ab-4dcc-ac55-19c4225db92e
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: a3bcadf4-a1ab-4dcc-ac55-19c4225db92e
     OutputPortName: Out
     InputNodeGuid: 078191c0-21b1-4e51-a6cd-d5a3d483615b
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 078191c0-21b1-4e51-a6cd-d5a3d483615b
     OutputPortName: Out
     InputNodeGuid: 76f04240-34bb-4be8-8e57-ebf77f9fc1f6
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 76f04240-34bb-4be8-8e57-ebf77f9fc1f6
     OutputPortName: Out
     InputNodeGuid: 79e3cc1b-1fe9-4747-88a5-86935a1f06c2
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: 79e3cc1b-1fe9-4747-88a5-86935a1f06c2
     OutputPortName: Out
     InputNodeGuid: ba2fda12-0d80-4c08-a5a8-161e886a82b3
     InputPortName: In
+    Waypoints: []
   - OutputNodeGuid: ba2fda12-0d80-4c08-a5a8-161e886a82b3
     OutputPortName: Out
     InputNodeGuid: df3ec677-26d5-4e27-81a7-4a8a538efa64
     InputPortName: In
+    Waypoints: []
   Members: []
   TargetTypeName: NovelNodeSource, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
     PublicKeyToken=null
@@ -186,10 +192,10 @@ MonoBehaviour:
         Title: "\u30A2\u30CB\u30E1\u30FC\u30B7\u30E7\u30F3\u3092\u518D\u751F"
         Position:
           serializedVersion: 2
-          x: 400
-          y: 460
-          width: 0
-          height: 0
+          x: 2048.6667
+          y: 200
+          width: 410
+          height: 152
         Params:
         - Key: animationKey
           Value:

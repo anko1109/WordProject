@@ -12,11 +12,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8a75c991a46fdf242989c3cb294ea3e8, type: 3}
   m_Name: NovelGraph
   m_EditorClassIdentifier: Assembly-CSharp::VisualScriptingGraphData
-  Nodes: []
+  Nodes:
+  - rid: 4064563856409624647
   Edges: []
   Members: []
   TargetTypeName: NovelNodeSource, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
     PublicKeyToken=null
   references:
     version: 2
-    RefIds: []
+    RefIds:
+    - rid: 4064563856409624647
+      type: {class: StartNodeData, ns: , asm: Assembly-CSharp}
+      data:
+        Guid: 0b95147c-f64c-4ece-a321-32b9de3a83b8
+        Title: "\u958B\u59CB"
+        Position:
+          serializedVersion: 2
+          x: 100
+          y: 200
+          width: 0
+          height: 0
+        Params: []
